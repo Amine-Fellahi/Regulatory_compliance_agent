@@ -9,3 +9,5 @@ generation/logs/
 evaluation/runs/answers_*.jsonl
 evaluation/runs/ollama_serve*.log
 evaluation/runs/retrieval_fixture*.json
+evaluation/runs/*.log
+.claude/
