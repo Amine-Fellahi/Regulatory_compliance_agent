@@ -1,0 +1,89 @@
+{
+ "q009/right": {
+  "fail": [],
+  "warn": []
+ },
+ "q001/right": {
+  "fail": [],
+  "warn": []
+ },
+ "q014/right": {
+  "fail": [],
+  "warn": []
+ },
+ "q019/right": {
+  "fail": [],
+  "warn": []
+ },
+ "q011/right_abstain": {
+  "fail": [],
+  "warn": []
+ },
+ "q009/wrong_fake_citation_id": {
+  "fail": [
+   "citation_ids",
+   "context_membership",
+   "quotes_verbatim",
+   "required_gold"
+  ],
+  "warn": []
+ },
+ "q009/wrong_quote_in_sibling_chunk": {
+  "fail": [
+   "quotes_verbatim"
+  ],
+  "warn": []
+ },
+ "q010/wrong_language_english_for_french": {
+  "fail": [],
+  "warn": [
+   "language"
+  ]
+ },
+ "q001/wrong_missing_required_fact": {
+  "fail": [
+   "required_facts"
+  ],
+  "warn": []
+ },
+ "q011/wrong_answered_out_of_scope": {
+  "fail": [
+   "abstention"
+  ],
+  "warn": []
+ },
+ "q003/wrong_refused_in_scope": {
+  "fail": [
+   "abstention"
+  ],
+  "warn": []
+ },
+ "q013/wrong_empco_date_without_article_4": {
+  "fail": [
+   "empco_rule",
+   "required_gold"
+  ],
+  "warn": []
+ },
+ "q017/wrong_empco_via_ucpd_cites_empco_only": {
+  "fail": [
+   "empco_rule",
+   "required_gold"
+  ],
+  "warn": [
+   "amending_or_recital_only"
+  ]
+ },
+ "q001/wrong_no_disclaimer": {
+  "fail": [
+   "disclaimer"
+  ],
+  "warn": []
+ },
+ "q011/wrong_abstain_with_citations": {
+  "fail": [
+   "abstain_has_no_citations"
+  ],
+  "warn": []
+ }
+}

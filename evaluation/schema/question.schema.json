@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "regulatory-rag/evaluation/question.schema.json",
+  "title": "Evaluation question record (one JSON object per line)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["qid", "pair_id", "lang", "question", "category", "answerable",
+               "expected_frameworks", "gold", "expected_behavior", "review", "verified"],
+  "properties": {
+    "qid": {"type": "string", "pattern": "^q[0-9]{3}$"},
+    "pair_id": {"type": "string", "pattern": "^p[0-9]{2}$",
+                "description": "EN/FR twin pair. Both twins share identical gold, expected_frameworks, answerable, category, gold_hint."},
+    "lang": {"type": "string", "enum": ["EN", "FR"]},
+    "question": {"type": "string", "minLength": 10},
+    "category": {"type": "string",
+                 "enum": ["ppwr", "ucpd", "empco_via_ucpd", "empco_direct", "out_of_scope"]},
+    "answerable": {"type": "boolean",
+                   "description": "false = the corpus does not contain the answer (expected_behavior must be abstain, gold.required empty)."},
+    "expected_frameworks": {
+      "type": "array", "uniqueItems": true,
+      "items": {"type": "string", "enum": ["ppwr", "ucpd", "empco"]},
+      "description": "Frameworks the retrieved set is expected to cover. Explicit per question; EmpCo-themed substantive questions expect ucpd, direct EmpCo questions (e.g. application date) override to [\"empco\"]. Every framework in gold.required must be listed."
+    },
+    "gold": {
+      "type": "object", "additionalProperties": false, "required": ["required", "acceptable"],
+      "properties": {
+        "required": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/parent_id"},
+                     "description": "Article-level gold (parent_article_id). Scored for recall/hit."},
+        "acceptable": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/parent_id"},
+                       "description": "Also relevant; not penalised when retrieved, not required."}
+      }
+    },
+    "gold_hint": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "annex_points": {"type": "array", "items": {"type": "string", "minLength": 1},
+                         "description": "Point labels inside an annex (e.g. 4c). NOT scored. Language-neutral EN labels."}
+      }
+    },
+    "gold_chunks": {
+      "type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/chunk_id"},
+      "description": "OPTIONAL, roadmap for the 40-question set: chunk-level gold. Unused in the smoke set."
+    },
+    "answer_checks": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "must_contain_any": {
+          "type": "array", "items": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+          "description": "AND of groups, OR within a group; case-insensitive substring match on the answer. Deterministic, no LLM judge."
+        }
+      }
+    },
+    "expected_behavior": {"type": "string", "enum": ["answer", "abstain"]},
+    "review": {"type": "string", "enum": ["draft", "owner_approved"],
+               "description": "draft = written by eval-runner, not yet approved. owner_approved = owner wrote/approved it."},
+    "verified": {
+      "type": "object", "additionalProperties": false, "required": ["by", "date", "evidence"],
+      "properties": {
+        "by": {"type": "string", "minLength": 1},
+        "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["id", "quote"],
+            "properties": {"id": {"$ref": "#/$defs/parent_id"}, "quote": {"type": "string", "minLength": 8}}
+          },
+          "description": "Short verbatim substrings from the parent text, in the question's language."
+        }
+      }
+    },
+    "notes": {"type": "string"}
+  },
+  "$defs": {
+    "parent_id": {"type": "string", "pattern": "^(ppwr|ucpd|empco):(recital|article|annex):[A-Za-z0-9]+$"},
+    "chunk_id": {"type": "string", "pattern": "^(ppwr|ucpd|empco):(recital|article|annex):[A-Za-z0-9]+#.+$"}
+  }
+}

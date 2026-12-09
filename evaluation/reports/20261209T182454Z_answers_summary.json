@@ -1,0 +1,326 @@
+{
+ "banner": "LOCAL MODEL RUN: small local model, PRELIMINARY: these numbers are not a statement about answer quality of any production model. LOCAL PROFILE (top_k 3, context ~3500 tokens). PRELIMINARY: draft questions, n=5.",
+ "run_id": "20261209T181937Z_a",
+ "client_kind": "ollama",
+ "model_id": "llama3.2",
+ "questions_path": "evaluation/questions/smoke_v1.draft.jsonl",
+ "questions_sha256": "d08f4e938f17c52f7cc6816f72bdd0417c0cdd6e02ab501951202c39d26d7c93",
+ "hash_mismatch_accepted": false,
+ "index_manifest_sha256": "4c7d1e1e44a5be3c4b6b567c64b92124f53be635b9d79f77cdb22ca2315ce8a8",
+ "system_prompt_sha256": "5aee57872c7948ecedfa95e91080f16cd1eae8fa2498cfc8d631805a65695d08",
+ "n": 5,
+ "gate_floor_calibrated": false,
+ "gate_floor": {
+  "EN": 0.45,
+  "FR": 0.45
+ },
+ "per_check_pass_rate": {
+  "schema": {
+   "severity": "fail",
+   "k": 5,
+   "n": 5,
+   "rate": 1.0
+  },
+  "has_citations": {
+   "severity": "fail",
+   "k": 5,
+   "n": 5,
+   "rate": 1.0
+  },
+  "citation_ids": {
+   "severity": "fail",
+   "k": 1,
+   "n": 5,
+   "rate": 0.2
+  },
+  "context_membership": {
+   "severity": "fail",
+   "k": 3,
+   "n": 5,
+   "rate": 0.6
+  },
+  "quotes_verbatim": {
+   "severity": "fail",
+   "k": 2,
+   "n": 5,
+   "rate": 0.4
+  },
+  "abstain_has_no_citations": {
+   "severity": "fail",
+   "k": 0,
+   "n": 0,
+   "rate": null
+  },
+  "empco_rule": {
+   "severity": "fail",
+   "k": 5,
+   "n": 5,
+   "rate": 1.0
+  },
+  "abstention": {
+   "severity": "fail",
+   "k": 4,
+   "n": 5,
+   "rate": 0.8
+  },
+  "required_facts": {
+   "severity": "fail",
+   "k": 0,
+   "n": 4,
+   "rate": 0.0
+  },
+  "required_gold": {
+   "severity": "fail",
+   "k": 4,
+   "n": 4,
+   "rate": 1.0
+  },
+  "disclaimer": {
+   "severity": "fail",
+   "k": 5,
+   "n": 5,
+   "rate": 1.0
+  },
+  "amending_or_recital_only": {
+   "severity": "warn",
+   "k": 5,
+   "n": 5,
+   "rate": 1.0
+  },
+  "language": {
+   "severity": "warn",
+   "k": 5,
+   "n": 5,
+   "rate": 1.0
+  },
+  "language_field": {
+   "severity": "warn",
+   "k": 5,
+   "n": 5,
+   "rate": 1.0
+  },
+  "runtime_verified": {
+   "severity": "metric",
+   "k": 1,
+   "n": 5,
+   "rate": 0.2
+  }
+ },
+ "refusal_rate": {
+  "k": 0,
+  "n": 5,
+  "rate": 0.0
+ },
+ "false_refusal_rate": {
+  "k": 0,
+  "n": 4,
+  "rate": 0.0
+ },
+ "false_accept_rate": {
+  "k": 1,
+  "n": 1,
+  "rate": 1.0
+ },
+ "abstention_split": {
+  "gate": 0,
+  "llm": 0
+ },
+ "clean_answers": {
+  "k": 0,
+  "n": 5,
+  "rate": 0.0
+ },
+ "runtime_status_counts": {
+  "unverified": 4,
+  "verified": 1
+ },
+ "by_category": {
+  "empco_direct": {
+   "n": 1,
+   "clean": {
+    "k": 0,
+    "n": 1,
+    "rate": 0.0
+   },
+   "abstained": {
+    "k": 0,
+    "n": 1,
+    "rate": 0.0
+   },
+   "any_fail": {
+    "k": 1,
+    "n": 1,
+    "rate": 1.0
+   }
+  },
+  "empco_via_ucpd": {
+   "n": 1,
+   "clean": {
+    "k": 0,
+    "n": 1,
+    "rate": 0.0
+   },
+   "abstained": {
+    "k": 0,
+    "n": 1,
+    "rate": 0.0
+   },
+   "any_fail": {
+    "k": 1,
+    "n": 1,
+    "rate": 1.0
+   }
+  },
+  "out_of_scope": {
+   "n": 1,
+   "clean": {
+    "k": 0,
+    "n": 1,
+    "rate": 0.0
+   },
+   "abstained": {
+    "k": 0,
+    "n": 1,
+    "rate": 0.0
+   },
+   "any_fail": {
+    "k": 1,
+    "n": 1,
+    "rate": 1.0
+   }
+  },
+  "ucpd": {
+   "n": 2,
+   "clean": {
+    "k": 0,
+    "n": 2,
+    "rate": 0.0
+   },
+   "abstained": {
+    "k": 0,
+    "n": 2,
+    "rate": 0.0
+   },
+   "any_fail": {
+    "k": 2,
+    "n": 2,
+    "rate": 1.0
+   }
+  }
+ },
+ "by_language": {
+  "EN": {
+   "n": 4,
+   "clean": {
+    "k": 0,
+    "n": 4,
+    "rate": 0.0
+   },
+   "abstained": {
+    "k": 0,
+    "n": 4,
+    "rate": 0.0
+   },
+   "any_fail": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0
+   }
+  },
+  "FR": {
+   "n": 1,
+   "clean": {
+    "k": 0,
+    "n": 1,
+    "rate": 0.0
+   },
+   "abstained": {
+    "k": 0,
+    "n": 1,
+    "rate": 0.0
+   },
+   "any_fail": {
+    "k": 1,
+    "n": 1,
+    "rate": 1.0
+   }
+  }
+ },
+ "pair_agreement": {
+  "pairs": 4,
+  "both_clean": 0,
+  "one_clean": 0,
+  "neither_clean": 4
+ },
+ "cost_usage": {
+  "cost_usd_total": 0.0,
+  "cache_hits": 0,
+  "models_served": [
+   "llama3.2"
+  ],
+  "input_tokens": 12759,
+  "output_tokens": 1262,
+  "cache_read_input_tokens": 0
+ },
+ "per_question": {
+  "q009": {
+   "lang": "EN",
+   "category": "ucpd",
+   "status": "unverified",
+   "abstained_by": null,
+   "fail": [
+    "citation_ids",
+    "context_membership",
+    "quotes_verbatim",
+    "required_facts"
+   ],
+   "warn": []
+  },
+  "q010": {
+   "lang": "FR",
+   "category": "ucpd",
+   "status": "unverified",
+   "abstained_by": null,
+   "fail": [
+    "citation_ids",
+    "context_membership",
+    "quotes_verbatim",
+    "required_facts"
+   ],
+   "warn": []
+  },
+  "q011": {
+   "lang": "EN",
+   "category": "out_of_scope",
+   "status": "unverified",
+   "abstained_by": null,
+   "fail": [
+    "abstention",
+    "citation_ids",
+    "quotes_verbatim"
+   ],
+   "warn": []
+  },
+  "q013": {
+   "lang": "EN",
+   "category": "empco_direct",
+   "status": "verified",
+   "abstained_by": null,
+   "fail": [
+    "required_facts"
+   ],
+   "warn": []
+  },
+  "q017": {
+   "lang": "EN",
+   "category": "empco_via_ucpd",
+   "status": "unverified",
+   "abstained_by": null,
+   "fail": [
+    "citation_ids",
+    "required_facts"
+   ],
+   "warn": []
+  }
+ }
+}

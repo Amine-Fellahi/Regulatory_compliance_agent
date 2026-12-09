@@ -1,0 +1,454 @@
+{
+  "anomalies": [
+    {
+      "id": "empco:annex:1",
+      "kind": "missing_title",
+      "lang": "EN"
+    },
+    {
+      "id": "empco:annex:1",
+      "kind": "missing_title",
+      "lang": "FR"
+    },
+    {
+      "id": "ppwr:annex:X",
+      "kind": "missing_title",
+      "lang": "EN"
+    },
+    {
+      "id": "ppwr:annex:X",
+      "kind": "missing_title",
+      "lang": "FR"
+    }
+  ],
+  "checks": [
+    {
+      "detail": "data/raw/empco/32024L0825_EN.html",
+      "name": "sha256 matches manifest [empco EN 32024L0825]",
+      "status": "pass"
+    },
+    {
+      "detail": "data/raw/empco/32024L0825_FR.html",
+      "name": "sha256 matches manifest [empco FR 32024L0825]",
+      "status": "pass"
+    },
+    {
+      "detail": "data/raw/ppwr/32025R0040_EN.html",
+      "name": "sha256 matches manifest [ppwr EN 32025R0040]",
+      "status": "pass"
+    },
+    {
+      "detail": "data/raw/ppwr/02025R0040-20250122_FR.html",
+      "name": "sha256 matches manifest [ppwr FR 02025R0040-20250122]",
+      "status": "pass"
+    },
+    {
+      "detail": "data/raw/ppwr/32025R0040_FR.html",
+      "name": "sha256 matches manifest [ppwr FR 32025R0040]",
+      "status": "pass"
+    },
+    {
+      "detail": "data/raw/ucpd/02005L0029-20260927_EN.html",
+      "name": "sha256 matches manifest [ucpd EN 02005L0029-20260927]",
+      "status": "pass"
+    },
+    {
+      "detail": "data/raw/ucpd/32005L0029_EN.html",
+      "name": "sha256 matches manifest [ucpd EN 32005L0029]",
+      "status": "pass"
+    },
+    {
+      "detail": "data/raw/ucpd/02005L0029-20260927_FR.html",
+      "name": "sha256 matches manifest [ucpd FR 02005L0029-20260927]",
+      "status": "pass"
+    },
+    {
+      "detail": "data/raw/ucpd/32005L0029_FR.html",
+      "name": "sha256 matches manifest [ucpd FR 32005L0029]",
+      "status": "pass"
+    },
+    {
+      "detail": "got {'recital': 42, 'article': 6, 'annex': 1}, expected {'recital': 42, 'article': 6, 'annex': 1}",
+      "name": "counts [empco EN]",
+      "status": "pass"
+    },
+    {
+      "detail": "got {'recital': 42, 'article': 6, 'annex': 1}, expected {'recital': 42, 'article': 6, 'annex': 1}",
+      "name": "counts [empco FR]",
+      "status": "pass"
+    },
+    {
+      "detail": "got {'recital': 188, 'article': 71, 'annex': 13}, expected {'recital': 188, 'article': 71, 'annex': 13}",
+      "name": "counts [ppwr EN]",
+      "status": "pass"
+    },
+    {
+      "detail": "got {'recital': 188, 'article': 71, 'annex': 13}, expected {'recital': 188, 'article': 71, 'annex': 13}",
+      "name": "counts [ppwr FR]",
+      "status": "pass"
+    },
+    {
+      "detail": "got {'recital': 25, 'article': 22, 'annex': 2}, expected {'recital': 25, 'article': 22, 'annex': 2}",
+      "name": "counts [ucpd EN]",
+      "status": "pass"
+    },
+    {
+      "detail": "got {'recital': 25, 'article': 22, 'annex': 2}, expected {'recital': 25, 'article': 22, 'annex': 2}",
+      "name": "counts [ucpd FR]",
+      "status": "pass"
+    },
+    {
+      "detail": "",
+      "name": "unique ids [empco EN]",
+      "status": "pass"
+    },
+    {
+      "detail": "",
+      "name": "no empty text [empco EN]",
+      "status": "pass"
+    },
+    {
+      "detail": "",
+      "name": "unique ids [empco FR]",
+      "status": "pass"
+    },
+    {
+      "detail": "",
+      "name": "no empty text [empco FR]",
+      "status": "pass"
+    },
+    {
+      "detail": "",
+      "name": "unique ids [ppwr EN]",
+      "status": "pass"
+    },
+    {
+      "detail": "",
+      "name": "no empty text [ppwr EN]",
+      "status": "pass"
+    },
+    {
+      "detail": "",
+      "name": "unique ids [ppwr FR]",
+      "status": "pass"
+    },
+    {
+      "detail": "",
+      "name": "no empty text [ppwr FR]",
+      "status": "pass"
+    },
+    {
+      "detail": "",
+      "name": "unique ids [ucpd EN]",
+      "status": "pass"
+    },
+    {
+      "detail": "",
+      "name": "no empty text [ucpd EN]",
+      "status": "pass"
+    },
+    {
+      "detail": "",
+      "name": "unique ids [ucpd FR]",
+      "status": "pass"
+    },
+    {
+      "detail": "",
+      "name": "no empty text [ucpd FR]",
+      "status": "pass"
+    },
+    {
+      "detail": "only EN: []; only FR: []",
+      "name": "EN/FR id sets identical [ppwr]",
+      "status": "pass"
+    },
+    {
+      "detail": "only EN: []; only FR: []",
+      "name": "EN/FR id sets identical [ucpd]",
+      "status": "pass"
+    },
+    {
+      "detail": "only EN: []; only FR: []",
+      "name": "EN/FR id sets identical [empco]",
+      "status": "pass"
+    },
+    {
+      "detail": "got 47, expected 47",
+      "name": "UCPD Annex I top-level points [EN]",
+      "status": "pass"
+    },
+    {
+      "detail": "got 47, expected 47",
+      "name": "UCPD Annex I top-level points [FR]",
+      "status": "pass"
+    },
+    {
+      "detail": "",
+      "name": "UCPD Annex I point keys aligned EN/FR (bis/ter mapped)",
+      "status": "pass"
+    },
+    {
+      "detail": "",
+      "name": "no leftover footnote/modref/arrow chars [empco EN]",
+      "status": "pass"
+    },
+    {
+      "detail": "",
+      "name": "no leftover footnote/modref/arrow chars [empco FR]",
+      "status": "pass"
+    },
+    {
+      "detail": "",
+      "name": "no leftover footnote/modref/arrow chars [ppwr EN]",
+      "status": "pass"
+    },
+    {
+      "detail": "",
+      "name": "no leftover footnote/modref/arrow chars [ppwr FR]",
+      "status": "pass"
+    },
+    {
+      "detail": "",
+      "name": "no leftover footnote/modref/arrow chars [ucpd EN]",
+      "status": "pass"
+    },
+    {
+      "detail": "",
+      "name": "no leftover footnote/modref/arrow chars [ucpd FR]",
+      "status": "pass"
+    }
+  ],
+  "files": {
+    "data/parsed/empco/EN.json": {
+      "counts": {
+        "annex": 1,
+        "article": 6,
+        "recital": 42
+      },
+      "sha256": "71d9e21185de0b47422369b6313760568d321990f439f0e840145ffa201893ab"
+    },
+    "data/parsed/empco/FR.json": {
+      "counts": {
+        "annex": 1,
+        "article": 6,
+        "recital": 42
+      },
+      "sha256": "fd2c2492bb11b86c1ff7a2113232042a5c941a793f65f26f206ce8f31bf1b916"
+    },
+    "data/parsed/ppwr/EN.json": {
+      "counts": {
+        "annex": 13,
+        "article": 71,
+        "recital": 188
+      },
+      "sha256": "1ed4deefaafc2556a38784c55ab4368e57ef5108d3d9502fd8dbe62fbddf0ef0"
+    },
+    "data/parsed/ppwr/FR.json": {
+      "counts": {
+        "annex": 13,
+        "article": 71,
+        "recital": 188
+      },
+      "sha256": "3f6a0d3d585191ca3e3f3016eb83f1de539a044694a1957d3cdcaaf76984374c"
+    },
+    "data/parsed/ucpd/EN.json": {
+      "counts": {
+        "annex": 2,
+        "article": 22,
+        "recital": 25
+      },
+      "sha256": "b78bbe0ff2ad4502dd48861d388beb013cbc78249e05f6bde8710b8a98ca129d"
+    },
+    "data/parsed/ucpd/FR.json": {
+      "counts": {
+        "annex": 2,
+        "article": 22,
+        "recital": 25
+      },
+      "sha256": "b71e4e1b8dcce6b67fb3e90d89e03923dcc2d806a4db86f05714cbed651c4cd4"
+    }
+  },
+  "sources": {
+    "empco/EN": [
+      {
+        "celex": "32024L0825",
+        "file": "data/raw/empco/32024L0825_EN.html",
+        "manifest_sha256": "0aa54793ab2480487badde2506e8675cd49d08c28b3a4e2d0e47488c570d6549",
+        "take": [
+          "annexes",
+          "articles",
+          "recitals"
+        ]
+      }
+    ],
+    "empco/FR": [
+      {
+        "celex": "32024L0825",
+        "file": "data/raw/empco/32024L0825_FR.html",
+        "manifest_sha256": "1d4c64edf050e0519491172f829428ab408a9973c9eb355fb7e88340ee19fbab",
+        "take": [
+          "annexes",
+          "articles",
+          "recitals"
+        ]
+      }
+    ],
+    "ppwr/EN": [
+      {
+        "celex": "32025R0040",
+        "file": "data/raw/ppwr/32025R0040_EN.html",
+        "manifest_sha256": "f3174f0ac946db202bfa2e5c284216d87e9178ec1fde147a90f9b275124dd060",
+        "take": [
+          "annexes",
+          "articles",
+          "recitals"
+        ]
+      }
+    ],
+    "ppwr/FR": [
+      {
+        "celex": "02025R0040-20250122",
+        "file": "data/raw/ppwr/02025R0040-20250122_FR.html",
+        "manifest_sha256": "f62b0bbf4b4e9a0ca05935cb7a7b7c92271dc8b5639a413d86951a9b86fb4c85",
+        "take": [
+          "annexes",
+          "articles"
+        ]
+      },
+      {
+        "celex": "32025R0040",
+        "file": "data/raw/ppwr/32025R0040_FR.html",
+        "manifest_sha256": "1312eee4c2bdd9f8035e4dd71051fdaf08a0815c4b872ececbc3de8c66e06e67",
+        "take": [
+          "recitals"
+        ]
+      }
+    ],
+    "ucpd/EN": [
+      {
+        "celex": "02005L0029-20260927",
+        "file": "data/raw/ucpd/02005L0029-20260927_EN.html",
+        "manifest_sha256": "1ebbb7b9f2c7c7712b0c3bd19f4319cb5a52ac9514dc008bd34084c550f77138",
+        "take": [
+          "annexes",
+          "articles"
+        ]
+      },
+      {
+        "celex": "32005L0029",
+        "file": "data/raw/ucpd/32005L0029_EN.html",
+        "manifest_sha256": "e3bb49ef6c1bc917e05b26032df8d8dd2a37f36fbf1b86bf3f839505419f0c52",
+        "take": [
+          "recitals"
+        ]
+      }
+    ],
+    "ucpd/FR": [
+      {
+        "celex": "02005L0029-20260927",
+        "file": "data/raw/ucpd/02005L0029-20260927_FR.html",
+        "manifest_sha256": "e43f27147e0164dc6d482fb92bc3ad528f4171d6f9adb2b26613c2b3f38ddb50",
+        "take": [
+          "annexes",
+          "articles"
+        ]
+      },
+      {
+        "celex": "32005L0029",
+        "file": "data/raw/ucpd/32005L0029_FR.html",
+        "manifest_sha256": "93b4999589f01d69339f1e4358f703b57a16cded66e7379e994d41347cc19579",
+        "take": [
+          "recitals"
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "anomalies": 4,
+    "checks_failed": 0,
+    "checks_passed": 39,
+    "warnings": 5
+  },
+  "warnings": [
+    {
+      "en_label_keys": [
+        "1",
+        "a",
+        "b",
+        "2",
+        "3",
+        "4",
+        "5",
+        "a",
+        "7",
+        "a",
+        "b",
+        "c",
+        "8",
+        "9",
+        "b",
+        "10",
+        "11",
+        "12"
+      ],
+      "fr_label_keys": [
+        "1",
+        "a",
+        "2",
+        "b",
+        "3",
+        "2",
+        "3",
+        "4",
+        "3",
+        "5",
+        "a",
+        "7",
+        "a",
+        "b",
+        "c",
+        "8",
+        "9",
+        "b",
+        "10",
+        "11",
+        "12"
+      ],
+      "id": "ppwr:article:67",
+      "kind": "en_fr_label_sequence_divergence",
+      "note": "review"
+    },
+    {
+      "id": "ppwr:article:24",
+      "kind": "corrigendum_in_consolidated_source",
+      "lang": "FR",
+      "markers": [
+        "R(01)"
+      ],
+      "note": "consolidated text contains corrigendum-modified passages; the other language may come from the uncorrected original (PPWR art_29 EN/FR divergence accepted by user decision)"
+    },
+    {
+      "id": "ppwr:article:29",
+      "kind": "corrigendum_in_consolidated_source",
+      "lang": "FR",
+      "markers": [
+        "R(01)"
+      ],
+      "note": "consolidated text contains corrigendum-modified passages; the other language may come from the uncorrected original (PPWR art_29 EN/FR divergence accepted by user decision)"
+    },
+    {
+      "id": "ucpd:article:15",
+      "kind": "amending_article_not_flagged",
+      "lang": "EN",
+      "note": "amends other instruments; flagged only for EmpCo per user decision",
+      "title": "Amendments to Directives 97/7/EC and 2002/65/EC"
+    },
+    {
+      "id": "ucpd:article:15",
+      "kind": "amending_article_not_flagged",
+      "lang": "FR",
+      "note": "amends other instruments; flagged only for EmpCo per user decision",
+      "title": "Modifications des directives 97/7/CE et 2002/65/CE"
+    }
+  ]
+}

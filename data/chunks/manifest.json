@@ -1,0 +1,452 @@
+{
+  "params": {
+    "encoding": "cl100k_base",
+    "max_tokens": 700,
+    "hard_cap": 1000,
+    "min_tail_tokens": 80,
+    "overlap_tokens": 0,
+    "split_order": [
+      "paragraph",
+      "point",
+      "table_row"
+    ],
+    "split_plan": "computed on max(EN,FR) token sizes, applied to both languages"
+  },
+  "files": {
+    "ppwr/EN": {
+      "chunks": 373,
+      "by_part": {
+        "recital": 188,
+        "article": 144,
+        "annex": 41
+      },
+      "split_records": 39,
+      "tokens": {
+        "min": 30,
+        "p50": 205,
+        "p90": 421,
+        "p99": 497,
+        "max": 550,
+        "mean": 228.3
+      }
+    },
+    "ppwr/FR": {
+      "chunks": 373,
+      "by_part": {
+        "recital": 188,
+        "article": 144,
+        "annex": 41
+      },
+      "split_records": 39,
+      "tokens": {
+        "min": 44,
+        "p50": 326,
+        "p90": 659,
+        "p99": 703,
+        "max": 951,
+        "mean": 365.5
+      }
+    },
+    "ucpd/EN": {
+      "chunks": 64,
+      "by_part": {
+        "recital": 25,
+        "article": 32,
+        "annex": 7
+      },
+      "split_records": 8,
+      "tokens": {
+        "min": 19,
+        "p50": 167,
+        "p90": 432,
+        "p99": 522,
+        "max": 522,
+        "mean": 206.6
+      }
+    },
+    "ucpd/FR": {
+      "chunks": 64,
+      "by_part": {
+        "recital": 25,
+        "article": 32,
+        "annex": 7
+      },
+      "split_records": 8,
+      "tokens": {
+        "min": 24,
+        "p50": 258,
+        "p90": 673,
+        "p99": 696,
+        "max": 696,
+        "mean": 319.2
+      }
+    },
+    "empco/EN": {
+      "chunks": 55,
+      "by_part": {
+        "recital": 42,
+        "article": 12,
+        "annex": 1
+      },
+      "split_records": 2,
+      "tokens": {
+        "min": 20,
+        "p50": 181,
+        "p90": 422,
+        "p99": 576,
+        "max": 576,
+        "mean": 201.3
+      }
+    },
+    "empco/FR": {
+      "chunks": 55,
+      "by_part": {
+        "recital": 42,
+        "article": 12,
+        "annex": 1
+      },
+      "split_records": 2,
+      "tokens": {
+        "min": 25,
+        "p50": 275,
+        "p90": 638,
+        "p99": 882,
+        "max": 882,
+        "mean": 307.8
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "record counts ppwr/EN == {'recital': 188, 'article': 71, 'annex': 13}",
+      "status": "pass",
+      "detail": "{'recital': 188, 'article': 71, 'annex': 13}"
+    },
+    {
+      "name": "parent_article_id non-null and resolves [ppwr/EN]",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "no duplicate (chunk_id,lang) [ppwr/EN]",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "hard cap 1000 respected [ppwr/EN]",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "coverage: all record text present in chunks [ppwr/EN]",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "record counts ppwr/FR == {'recital': 188, 'article': 71, 'annex': 13}",
+      "status": "pass",
+      "detail": "{'recital': 188, 'article': 71, 'annex': 13}"
+    },
+    {
+      "name": "parent_article_id non-null and resolves [ppwr/FR]",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "no duplicate (chunk_id,lang) [ppwr/FR]",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "hard cap 1000 respected [ppwr/FR]",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "coverage: all record text present in chunks [ppwr/FR]",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "EN/FR chunk-id set equality [ppwr]",
+      "status": "pass",
+      "detail": "EN-only=[] FR-only=[]"
+    },
+    {
+      "name": "record counts ucpd/EN == {'recital': 25, 'article': 22, 'annex': 2}",
+      "status": "pass",
+      "detail": "{'recital': 25, 'article': 22, 'annex': 2}"
+    },
+    {
+      "name": "parent_article_id non-null and resolves [ucpd/EN]",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "no duplicate (chunk_id,lang) [ucpd/EN]",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "hard cap 1000 respected [ucpd/EN]",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "coverage: all record text present in chunks [ucpd/EN]",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "record counts ucpd/FR == {'recital': 25, 'article': 22, 'annex': 2}",
+      "status": "pass",
+      "detail": "{'recital': 25, 'article': 22, 'annex': 2}"
+    },
+    {
+      "name": "parent_article_id non-null and resolves [ucpd/FR]",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "no duplicate (chunk_id,lang) [ucpd/FR]",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "hard cap 1000 respected [ucpd/FR]",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "coverage: all record text present in chunks [ucpd/FR]",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "EN/FR chunk-id set equality [ucpd]",
+      "status": "pass",
+      "detail": "EN-only=[] FR-only=[]"
+    },
+    {
+      "name": "record counts empco/EN == {'recital': 42, 'article': 6, 'annex': 1}",
+      "status": "pass",
+      "detail": "{'recital': 42, 'article': 6, 'annex': 1}"
+    },
+    {
+      "name": "parent_article_id non-null and resolves [empco/EN]",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "no duplicate (chunk_id,lang) [empco/EN]",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "hard cap 1000 respected [empco/EN]",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "coverage: all record text present in chunks [empco/EN]",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "record counts empco/FR == {'recital': 42, 'article': 6, 'annex': 1}",
+      "status": "pass",
+      "detail": "{'recital': 42, 'article': 6, 'annex': 1}"
+    },
+    {
+      "name": "parent_article_id non-null and resolves [empco/FR]",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "no duplicate (chunk_id,lang) [empco/FR]",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "hard cap 1000 respected [empco/FR]",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "coverage: all record text present in chunks [empco/FR]",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "EN/FR chunk-id set equality [empco]",
+      "status": "pass",
+      "detail": "EN-only=[] FR-only=[]"
+    }
+  ],
+  "warnings": [
+    "[ppwr] ppwr:article:67: children of p0/1/a differ across languages; kept atomic",
+    "[ppwr] ppwr:article:67: children of p0/1/b differ across languages; kept atomic",
+    "[ppwr] ppwr:article:67: children of p0/4 differ across languages; kept atomic",
+    "[ppwr] ppwr:annex:I: FR/EN paragraph trees differ in nesting; split on 9 language-neutral anchored segments",
+    "[ppwr] ppwr:annex:II: table t2 row counts differ across languages ([23, 24]); extra rows attached to last row chunk",
+    "[ppwr] ppwr:annex:V: table t0 row counts differ across languages ([7, 8]); extra rows attached to last row chunk",
+    "[ppwr] ppwr:annex:VI: FR/EN paragraph trees differ in nesting; split on 55 language-neutral anchored segments",
+    "[ppwr] ppwr:annex:IX: FR/EN paragraph trees differ in nesting; split on 28 language-neutral anchored segments",
+    "[ucpd] ucpd:article:11: children of 2/p3/—#0 differ across languages; kept atomic",
+    "[ucpd] ucpd:article:14: children of p0/1 differ across languages; kept atomic",
+    "[ucpd] ucpd:article:14: children of p0/2/—#1/p0 differ across languages; kept atomic",
+    "[ucpd] ucpd:article:14: children of p0/4 differ across languages; kept atomic",
+    "[ucpd] ucpd:annex:I: children of 31/—#0 differ across languages; kept atomic"
+  ],
+  "amending_chunks": [
+    {
+      "chunk_id": "empco:article:1#p0..p0/1/a",
+      "amends": [
+        "32005L0029"
+      ]
+    },
+    {
+      "chunk_id": "empco:article:1#p0/1/b..p0/1/b/r",
+      "amends": [
+        "32005L0029"
+      ]
+    },
+    {
+      "chunk_id": "empco:article:1#p0/1/b/s..p0/1/b/w",
+      "amends": [
+        "32005L0029"
+      ]
+    },
+    {
+      "chunk_id": "empco:article:1#p0/2..p0/4",
+      "amends": [
+        "32005L0029"
+      ]
+    },
+    {
+      "chunk_id": "empco:article:2#p0..p0/1",
+      "amends": [
+        "32011L0083"
+      ]
+    },
+    {
+      "chunk_id": "empco:article:2#p0/2",
+      "amends": [
+        "32011L0083"
+      ]
+    },
+    {
+      "chunk_id": "empco:article:2#p0/3",
+      "amends": [
+        "32011L0083"
+      ]
+    },
+    {
+      "chunk_id": "empco:article:2#p0/4..p0/6",
+      "amends": [
+        "32011L0083"
+      ]
+    },
+    {
+      "chunk_id": "empco:annex:1",
+      "amends": [
+        "32005L0029"
+      ]
+    }
+  ],
+  "amending_unflagged_warning": {
+    "ids": [
+      "ucpd:article:14",
+      "ucpd:article:15",
+      "ucpd:article:16"
+    ],
+    "note": "UCPD articles 14-16 amend other directives but parser did not flag is_amending; flags left as-is (parser output is authoritative)."
+  },
+  "smallest_10_en": [
+    {
+      "chunk_id": "ucpd:article:21",
+      "tokens": 19
+    },
+    {
+      "chunk_id": "empco:article:6",
+      "tokens": 20
+    },
+    {
+      "chunk_id": "ppwr:recital:118",
+      "tokens": 30
+    },
+    {
+      "chunk_id": "ppwr:recital:37",
+      "tokens": 31
+    },
+    {
+      "chunk_id": "ppwr:recital:110",
+      "tokens": 31
+    },
+    {
+      "chunk_id": "ucpd:recital:25",
+      "tokens": 31
+    },
+    {
+      "chunk_id": "ucpd:article:20",
+      "tokens": 31
+    },
+    {
+      "chunk_id": "empco:article:5",
+      "tokens": 33
+    },
+    {
+      "chunk_id": "ppwr:annex:II#p0..p1",
+      "tokens": 38
+    },
+    {
+      "chunk_id": "ucpd:article:2#p0/w",
+      "tokens": 38
+    }
+  ],
+  "largest_10_en": [
+    {
+      "chunk_id": "empco:recital:7",
+      "tokens": 576
+    },
+    {
+      "chunk_id": "ppwr:recital:60",
+      "tokens": 550
+    },
+    {
+      "chunk_id": "empco:recital:19",
+      "tokens": 541
+    },
+    {
+      "chunk_id": "ucpd:annex:II#p0..p11",
+      "tokens": 522
+    },
+    {
+      "chunk_id": "ppwr:article:3#1..1/4",
+      "tokens": 518
+    },
+    {
+      "chunk_id": "ppwr:annex:XIII#t0r45..t0r70",
+      "tokens": 512
+    },
+    {
+      "chunk_id": "empco:article:2#p0/4..p0/6",
+      "tokens": 502
+    },
+    {
+      "chunk_id": "ppwr:article:52#2..3",
+      "tokens": 497
+    },
+    {
+      "chunk_id": "ppwr:article:3#1/52..1/63",
+      "tokens": 487
+    },
+    {
+      "chunk_id": "ppwr:annex:XIII#t0r122..t0r158",
+      "tokens": 484
+    }
+  ],
+  "check_summary": {
+    "pass": 33
+  }
+}

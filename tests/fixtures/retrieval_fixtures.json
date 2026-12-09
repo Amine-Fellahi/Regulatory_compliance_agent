@@ -1,0 +1,779 @@
+{
+ "note": "real Retriever output; mode=hybrid; primary include_amending=False top_k=5; empco_date: frameworks=[empco], include_amending=True, top_k=2",
+ "entries": {
+  "FR|À partir de quand les emballages doivent-ils porter une étiquette harmonisée indiquant les matériaux qui les composent ?": {
+   "primary": {
+    "top1_dense_cosine": 0.7663522958755493,
+    "hits": [
+     {
+      "rank": 1,
+      "parent_id": "ppwr:article:12",
+      "chunk_id": "ppwr:article:12#1",
+      "framework": "ppwr",
+      "lang": "FR",
+      "score": 0.03278688524590164,
+      "dense_cosine": 0.7663522958755493,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 5
+     },
+     {
+      "rank": 2,
+      "parent_id": "ppwr:recital:72",
+      "chunk_id": "ppwr:recital:72",
+      "framework": "ppwr",
+      "lang": "FR",
+      "score": 0.03200204813108039,
+      "dense_cosine": 0.6828603744506836,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 3,
+      "parent_id": "ppwr:recital:67",
+      "chunk_id": "ppwr:recital:67",
+      "framework": "ppwr",
+      "lang": "FR",
+      "score": 0.029206349206349208,
+      "dense_cosine": 0.6323946714401245,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 4,
+      "parent_id": "ppwr:recital:74",
+      "chunk_id": "ppwr:recital:74",
+      "framework": "ppwr",
+      "lang": "FR",
+      "score": 0.029116045245077504,
+      "dense_cosine": 0.6936890482902527,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 5,
+      "parent_id": "ppwr:recital:68",
+      "chunk_id": "ppwr:recital:68",
+      "framework": "ppwr",
+      "lang": "FR",
+      "score": 0.028309409888357256,
+      "dense_cosine": 0.632192850112915,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     }
+    ]
+   },
+   "empco_date": {
+    "top1_dense_cosine": 0.64206862449646,
+    "hits": [
+     {
+      "rank": 1,
+      "parent_id": "empco:recital:28",
+      "chunk_id": "empco:recital:28",
+      "framework": "empco",
+      "lang": "FR",
+      "score": 0.031544957774465976,
+      "dense_cosine": 0.64206862449646,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 2,
+      "parent_id": "empco:recital:11",
+      "chunk_id": "empco:recital:11",
+      "framework": "empco",
+      "lang": "FR",
+      "score": 0.02967032967032967,
+      "dense_cosine": 0.5242992639541626,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     }
+    ]
+   }
+  },
+  "EN|When is a commercial practice considered misleading?": {
+   "primary": {
+    "top1_dense_cosine": 0.7648409605026245,
+    "hits": [
+     {
+      "rank": 1,
+      "parent_id": "ucpd:article:6",
+      "chunk_id": "ucpd:article:6#2",
+      "framework": "ucpd",
+      "lang": "EN",
+      "score": 0.03177805800756621,
+      "dense_cosine": 0.7648409605026245,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 2
+     },
+     {
+      "rank": 2,
+      "parent_id": "ucpd:article:7",
+      "chunk_id": "ucpd:article:7#1..3",
+      "framework": "ucpd",
+      "lang": "EN",
+      "score": 0.031754032258064516,
+      "dense_cosine": 0.7116424441337585,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 3
+     },
+     {
+      "rank": 3,
+      "parent_id": "empco:recital:2",
+      "chunk_id": "empco:recital:2",
+      "framework": "empco",
+      "lang": "EN",
+      "score": 0.031099324975891997,
+      "dense_cosine": 0.6440329551696777,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 4,
+      "parent_id": "ucpd:article:5",
+      "chunk_id": "ucpd:article:5",
+      "framework": "ucpd",
+      "lang": "EN",
+      "score": 0.030798389007344232,
+      "dense_cosine": 0.6501498818397522,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 5,
+      "parent_id": "ucpd:annex:I",
+      "chunk_id": "ucpd:annex:I#15..23c",
+      "framework": "ucpd",
+      "lang": "EN",
+      "score": 0.030309988518943745,
+      "dense_cosine": 0.6735650300979614,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 5
+     }
+    ]
+   },
+   "empco_date": {
+    "top1_dense_cosine": 0.6440329551696777,
+    "hits": [
+     {
+      "rank": 1,
+      "parent_id": "empco:recital:2",
+      "chunk_id": "empco:recital:2",
+      "framework": "empco",
+      "lang": "EN",
+      "score": 0.03278688524590164,
+      "dense_cosine": 0.6440329551696777,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 2,
+      "parent_id": "empco:recital:11",
+      "chunk_id": "empco:recital:11",
+      "framework": "empco",
+      "lang": "EN",
+      "score": 0.03225806451612903,
+      "dense_cosine": 0.6337926983833313,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     }
+    ]
+   }
+  },
+  "FR|Quand une pratique commerciale est-elle considérée comme trompeuse ?": {
+   "primary": {
+    "top1_dense_cosine": 0.775680422782898,
+    "hits": [
+     {
+      "rank": 1,
+      "parent_id": "ucpd:article:6",
+      "chunk_id": "ucpd:article:6#1",
+      "framework": "ucpd",
+      "lang": "FR",
+      "score": 0.032266458495966696,
+      "dense_cosine": 0.775680422782898,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 2
+     },
+     {
+      "rank": 2,
+      "parent_id": "ucpd:article:7",
+      "chunk_id": "ucpd:article:7#1..3",
+      "framework": "ucpd",
+      "lang": "FR",
+      "score": 0.032266458495966696,
+      "dense_cosine": 0.7410911321640015,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 3
+     },
+     {
+      "rank": 3,
+      "parent_id": "ucpd:article:5",
+      "chunk_id": "ucpd:article:5",
+      "framework": "ucpd",
+      "lang": "FR",
+      "score": 0.030309988518943745,
+      "dense_cosine": 0.6441973447799683,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 4,
+      "parent_id": "empco:recital:11",
+      "chunk_id": "empco:recital:11",
+      "framework": "empco",
+      "lang": "FR",
+      "score": 0.030117753623188408,
+      "dense_cosine": 0.6338703632354736,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 5,
+      "parent_id": "empco:recital:2",
+      "chunk_id": "empco:recital:2",
+      "framework": "empco",
+      "lang": "FR",
+      "score": 0.029910714285714284,
+      "dense_cosine": 0.666749119758606,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     }
+    ]
+   },
+   "empco_date": {
+    "top1_dense_cosine": 0.666749119758606,
+    "hits": [
+     {
+      "rank": 1,
+      "parent_id": "empco:recital:11",
+      "chunk_id": "empco:recital:11",
+      "framework": "empco",
+      "lang": "FR",
+      "score": 0.03252247488101534,
+      "dense_cosine": 0.6338703632354736,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 2,
+      "parent_id": "empco:recital:2",
+      "chunk_id": "empco:recital:2",
+      "framework": "empco",
+      "lang": "FR",
+      "score": 0.032266458495966696,
+      "dense_cosine": 0.666749119758606,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     }
+    ]
+   }
+  },
+  "EN|How many days does a consumer have to withdraw from a distance purchase?": {
+   "primary": {
+    "top1_dense_cosine": 0.5367721319198608,
+    "hits": [
+     {
+      "rank": 1,
+      "parent_id": "ppwr:recital:132",
+      "chunk_id": "ppwr:recital:132",
+      "framework": "ppwr",
+      "lang": "EN",
+      "score": 0.0315136476426799,
+      "dense_cosine": 0.524068295955658,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 2,
+      "parent_id": "empco:recital:38",
+      "chunk_id": "empco:recital:38",
+      "framework": "empco",
+      "lang": "EN",
+      "score": 0.030117753623188408,
+      "dense_cosine": 0.5084648132324219,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 3,
+      "parent_id": "ppwr:article:18",
+      "chunk_id": "ppwr:article:18#6..9",
+      "framework": "ppwr",
+      "lang": "EN",
+      "score": 0.028693528693528692,
+      "dense_cosine": 0.4850557744503021,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 2
+     },
+     {
+      "rank": 4,
+      "parent_id": "ucpd:article:15",
+      "chunk_id": "ucpd:article:15",
+      "framework": "ucpd",
+      "lang": "EN",
+      "score": 0.02844551282051282,
+      "dense_cosine": 0.5245943665504456,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 5,
+      "parent_id": "ucpd:recital:10",
+      "chunk_id": "ucpd:recital:10",
+      "framework": "ucpd",
+      "lang": "EN",
+      "score": 0.02815814850530376,
+      "dense_cosine": 0.5367721319198608,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     }
+    ]
+   },
+   "empco_date": {
+    "top1_dense_cosine": 0.5306513905525208,
+    "hits": [
+     {
+      "rank": 1,
+      "parent_id": "empco:recital:38",
+      "chunk_id": "empco:recital:38",
+      "framework": "empco",
+      "lang": "EN",
+      "score": 0.032266458495966696,
+      "dense_cosine": 0.5084648132324219,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 2,
+      "parent_id": "empco:article:2",
+      "chunk_id": "empco:article:2#p0/4..p0/6",
+      "framework": "empco",
+      "lang": "EN",
+      "score": 0.03177805800756621,
+      "dense_cosine": 0.5306513905525208,
+      "is_amending": true,
+      "amends": [
+       "32011L0083"
+      ],
+      "n_chunks_matched": 4
+     }
+    ]
+   }
+  },
+  "EN|From what date must Member States apply the national measures transposing the EmpCo Directive on empowering consumers for the green transition?": {
+   "primary": {
+    "top1_dense_cosine": 0.6849823594093323,
+    "hits": [
+     {
+      "rank": 1,
+      "parent_id": "empco:article:3",
+      "chunk_id": "empco:article:3",
+      "framework": "empco",
+      "lang": "EN",
+      "score": 0.032266458495966696,
+      "dense_cosine": 0.6551976203918457,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 2,
+      "parent_id": "empco:article:4",
+      "chunk_id": "empco:article:4",
+      "framework": "empco",
+      "lang": "EN",
+      "score": 0.03177805800756621,
+      "dense_cosine": 0.6849823594093323,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 3,
+      "parent_id": "empco:recital:1",
+      "chunk_id": "empco:recital:1",
+      "framework": "empco",
+      "lang": "EN",
+      "score": 0.030621785881252923,
+      "dense_cosine": 0.5817370414733887,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 4,
+      "parent_id": "empco:recital:40",
+      "chunk_id": "empco:recital:40",
+      "framework": "empco",
+      "lang": "EN",
+      "score": 0.029709507042253523,
+      "dense_cosine": 0.5754114389419556,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 5,
+      "parent_id": "ppwr:article:63",
+      "chunk_id": "ppwr:article:63#1..3",
+      "framework": "ppwr",
+      "lang": "EN",
+      "score": 0.029631255487269532,
+      "dense_cosine": 0.5899525880813599,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 2
+     }
+    ]
+   },
+   "empco_date": {
+    "top1_dense_cosine": 0.6849823594093323,
+    "hits": [
+     {
+      "rank": 1,
+      "parent_id": "empco:article:3",
+      "chunk_id": "empco:article:3",
+      "framework": "empco",
+      "lang": "EN",
+      "score": 0.032266458495966696,
+      "dense_cosine": 0.6551976203918457,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 2,
+      "parent_id": "empco:article:4",
+      "chunk_id": "empco:article:4",
+      "framework": "empco",
+      "lang": "EN",
+      "score": 0.032018442622950824,
+      "dense_cosine": 0.6849823594093323,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     }
+    ]
+   }
+  },
+  "FR|À partir de quelle date les États membres doivent-ils appliquer les mesures transposant la directive sur l'autonomisation des consommateurs en faveur de la transition écologique (EmpCo) ?": {
+   "primary": {
+    "top1_dense_cosine": 0.7039486169815063,
+    "hits": [
+     {
+      "rank": 1,
+      "parent_id": "empco:recital:14",
+      "chunk_id": "empco:recital:14",
+      "framework": "empco",
+      "lang": "FR",
+      "score": 0.032266458495966696,
+      "dense_cosine": 0.6667429208755493,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 2,
+      "parent_id": "empco:article:3",
+      "chunk_id": "empco:article:3",
+      "framework": "empco",
+      "lang": "FR",
+      "score": 0.0315136476426799,
+      "dense_cosine": 0.6707785725593567,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 3,
+      "parent_id": "empco:recital:40",
+      "chunk_id": "empco:recital:40",
+      "framework": "empco",
+      "lang": "FR",
+      "score": 0.02854251012145749,
+      "dense_cosine": 0.6126816272735596,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 4,
+      "parent_id": "empco:recital:1",
+      "chunk_id": "empco:recital:1",
+      "framework": "empco",
+      "lang": "FR",
+      "score": 0.027912386121341344,
+      "dense_cosine": 0.5984824895858765,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 5,
+      "parent_id": "empco:article:4",
+      "chunk_id": "empco:article:4",
+      "framework": "empco",
+      "lang": "FR",
+      "score": 0.026919758412424506,
+      "dense_cosine": 0.7039486169815063,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     }
+    ]
+   },
+   "empco_date": {
+    "top1_dense_cosine": 0.7039486169815063,
+    "hits": [
+     {
+      "rank": 1,
+      "parent_id": "empco:recital:14",
+      "chunk_id": "empco:recital:14",
+      "framework": "empco",
+      "lang": "FR",
+      "score": 0.032266458495966696,
+      "dense_cosine": 0.6667429208755493,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 2,
+      "parent_id": "empco:article:3",
+      "chunk_id": "empco:article:3",
+      "framework": "empco",
+      "lang": "FR",
+      "score": 0.03225806451612903,
+      "dense_cosine": 0.6707785725593567,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     }
+    ]
+   }
+  },
+  "EN|What is the capital of Australia?": {
+   "primary": {
+    "top1_dense_cosine": 0.3056231439113617,
+    "hits": [
+     {
+      "rank": 1,
+      "parent_id": "ppwr:article:67",
+      "chunk_id": "ppwr:article:67#p0..p0/4",
+      "framework": "ppwr",
+      "lang": "EN",
+      "score": 0.02782608695652174,
+      "dense_cosine": 0.27256613969802856,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 2
+     },
+     {
+      "rank": 2,
+      "parent_id": "ucpd:article:2",
+      "chunk_id": "ucpd:article:2#p0/j..p0/p",
+      "framework": "ucpd",
+      "lang": "EN",
+      "score": 0.027149321266968326,
+      "dense_cosine": 0.2668800950050354,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 4
+     },
+     {
+      "rank": 3,
+      "parent_id": "ppwr:recital:6",
+      "chunk_id": "ppwr:recital:6",
+      "framework": "ppwr",
+      "lang": "EN",
+      "score": 0.025708635464733027,
+      "dense_cosine": 0.26871374249458313,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 4,
+      "parent_id": "ppwr:recital:45",
+      "chunk_id": "ppwr:recital:45",
+      "framework": "ppwr",
+      "lang": "EN",
+      "score": 0.0226010101010101,
+      "dense_cosine": 0.2601611316204071,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 5,
+      "parent_id": "ucpd:recital:9",
+      "chunk_id": "ucpd:recital:9",
+      "framework": "ucpd",
+      "lang": "EN",
+      "score": 0.02218203737191079,
+      "dense_cosine": 0.2583591639995575,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     }
+    ]
+   },
+   "empco_date": {
+    "top1_dense_cosine": 0.25747740268707275,
+    "hits": [
+     {
+      "rank": 1,
+      "parent_id": "empco:annex:1",
+      "chunk_id": "empco:annex:1",
+      "framework": "empco",
+      "lang": "EN",
+      "score": 0.030834914611005692,
+      "dense_cosine": 0.2573813498020172,
+      "is_amending": true,
+      "amends": [
+       "32005L0029"
+      ],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 2,
+      "parent_id": "empco:recital:40",
+      "chunk_id": "empco:recital:40",
+      "framework": "empco",
+      "lang": "EN",
+      "score": 0.03009207275993712,
+      "dense_cosine": 0.23060503602027893,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     }
+    ]
+   }
+  },
+  "EN|How do I bake sourdough bread at home?": {
+   "primary": {
+    "top1_dense_cosine": 0.3667867183685303,
+    "hits": [
+     {
+      "rank": 1,
+      "parent_id": "ppwr:recital:56",
+      "chunk_id": "ppwr:recital:56",
+      "framework": "ppwr",
+      "lang": "EN",
+      "score": 0.03252247488101534,
+      "dense_cosine": 0.34143614768981934,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 2,
+      "parent_id": "ppwr:recital:162",
+      "chunk_id": "ppwr:recital:162",
+      "framework": "ppwr",
+      "lang": "EN",
+      "score": 0.0304147465437788,
+      "dense_cosine": 0.3231815993785858,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 3,
+      "parent_id": "ppwr:recital:55",
+      "chunk_id": "ppwr:recital:55",
+      "framework": "ppwr",
+      "lang": "EN",
+      "score": 0.03036576949620428,
+      "dense_cosine": 0.3315349221229553,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 4,
+      "parent_id": "ppwr:article:9",
+      "chunk_id": "ppwr:article:9#5..6",
+      "framework": "ppwr",
+      "lang": "EN",
+      "score": 0.028782894736842105,
+      "dense_cosine": 0.3180442452430725,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 2
+     },
+     {
+      "rank": 5,
+      "parent_id": "ppwr:annex:VII",
+      "chunk_id": "ppwr:annex:VII#p0..4",
+      "framework": "ppwr",
+      "lang": "EN",
+      "score": 0.027051561365286855,
+      "dense_cosine": 0.3116284906864166,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 2
+     }
+    ]
+   },
+   "empco_date": {
+    "top1_dense_cosine": 0.3205472528934479,
+    "hits": [
+     {
+      "rank": 1,
+      "parent_id": "empco:recital:7",
+      "chunk_id": "empco:recital:7",
+      "framework": "empco",
+      "lang": "EN",
+      "score": 0.03177805800756621,
+      "dense_cosine": 0.3205472528934479,
+      "is_amending": false,
+      "amends": [],
+      "n_chunks_matched": 1
+     },
+     {
+      "rank": 2,
+      "parent_id": "empco:article:2",
+      "chunk_id": "empco:article:2#p0..p0/1",
+      "framework": "empco",
+      "lang": "EN",
+      "score": 0.031754032258064516,
+      "dense_cosine": 0.30003005266189575,
+      "is_amending": true,
+      "amends": [
+       "32011L0083"
+      ],
+      "n_chunks_matched": 4
+     }
+    ]
+   }
+  }
+ }
+}

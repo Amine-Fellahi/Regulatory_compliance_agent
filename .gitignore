@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+.venv-retrieval/
+generation/cache/
+generation/logs/
+evaluation/runs/answers_*.jsonl
+evaluation/runs/ollama_serve*.log
+evaluation/runs/retrieval_fixture*.json

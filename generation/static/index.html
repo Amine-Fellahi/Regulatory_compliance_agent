@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EU Regulatory RAG — Retrieval Demo</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,sans-serif;background:#f5f5f5;color:#1a1a1a;min-height:100vh;display:flex;flex-direction:column}
+  header{background:#1e3a5f;color:#fff;padding:1rem 1.5rem}
+  header h1{font-size:1.25rem;font-weight:700}
+  header p{font-size:.8rem;opacity:.75;margin-top:.2rem}
+  main{flex:1;padding:1.5rem;max-width:900px;width:100%;margin:0 auto}
+  form{background:#fff;border:1px solid #ddd;border-radius:8px;padding:1rem;display:flex;flex-wrap:wrap;gap:.75rem;align-items:flex-end}
+  .field{display:flex;flex-direction:column;gap:.25rem}
+  .field label{font-size:.75rem;font-weight:600;color:#555;text-transform:uppercase;letter-spacing:.04em}
+  input[type=text]{border:1px solid #ccc;border-radius:4px;padding:.5rem .75rem;font-size:.95rem;width:100%;min-width:260px}
+  input[type=text]:focus{outline:2px solid #1e3a5f;border-color:#1e3a5f}
+  .radio-group{display:flex;gap:.5rem}
+  .radio-group label{display:flex;align-items:center;gap:.3rem;font-size:.9rem;cursor:pointer;padding:.35rem .65rem;border:1px solid #ccc;border-radius:4px;background:#fafafa}
+  .radio-group input[type=radio]{accent-color:#1e3a5f}
+  .radio-group label:has(input:checked){border-color:#1e3a5f;background:#e8f0fb;font-weight:600}
+  select{border:1px solid #ccc;border-radius:4px;padding:.45rem .6rem;font-size:.9rem;background:#fff}
+  button#search-btn{background:#1e3a5f;color:#fff;border:none;border-radius:4px;padding:.55rem 1.25rem;font-size:.95rem;font-weight:600;cursor:pointer;white-space:nowrap}
+  button#search-btn:disabled{background:#7a9abf;cursor:not-allowed}
+  #status{margin-top:1rem;padding:.6rem .9rem;border-radius:4px;font-size:.88rem;display:none}
+  #status.match{background:#e6f4ea;border:1px solid #81c784;color:#1b5e20}
+  #status.no-match{background:#fdecea;border:1px solid #ef9a9a;color:#b71c1c}
+  #status.error{background:#fff3e0;border:1px solid #ffb74d;color:#e65100}
+  #empco-note{margin-top:.75rem;padding:.65rem .9rem;background:#fffde7;border:1px solid #fff176;border-radius:4px;font-size:.83rem;color:#5d4037;display:none}
+  #results{margin-top:1rem;display:flex;flex-direction:column;gap:.75rem}
+  .card{background:#fff;border:1px solid #ddd;border-radius:6px;overflow:hidden}
+  .card-header{display:flex;align-items:center;gap:.5rem;padding:.6rem .9rem;background:#f9f9f9;border-bottom:1px solid #eee;flex-wrap:wrap}
+  .rank{font-weight:700;font-size:.95rem;color:#1e3a5f;min-width:1.8rem}
+  .parent-id{font-family:monospace;font-size:.8rem;color:#666}
+  .badge{font-size:.7rem;font-weight:700;padding:.15rem .4rem;border-radius:3px;text-transform:uppercase;letter-spacing:.05em}
+  .badge-fw{background:#1e3a5f;color:#fff}
+  .badge-ppwr{background:#2e7d32;color:#fff}
+  .badge-ucpd{background:#1565c0;color:#fff}
+  .badge-empco{background:#6a1b9a;color:#fff}
+  .badge-amending{background:#e65100;color:#fff}
+  .cosine{font-size:.8rem;color:#555;margin-left:auto}
+  .article-title{font-size:.85rem;color:#333;font-style:italic;width:100%}
+  .card-body{padding:.75rem .9rem}
+  .chunk-text{font-size:.85rem;line-height:1.55;white-space:pre-wrap;color:#222}
+  .chunk-id{font-family:monospace;font-size:.72rem;color:#888;margin-bottom:.35rem}
+  .expand-btn{background:none;border:1px solid #ccc;border-radius:3px;padding:.2rem .55rem;font-size:.78rem;color:#555;cursor:pointer;margin-top:.5rem}
+  .expand-btn:hover{background:#f0f0f0}
+  .full-text{display:none;margin-top:.5rem;font-size:.83rem;white-space:pre-wrap;line-height:1.5;color:#333;border-top:1px solid #eee;padding-top:.5rem}
+  #date-section{margin-top:.5rem}
+  #date-section h3{font-size:.8rem;font-weight:700;color:#555;text-transform:uppercase;letter-spacing:.05em;padding:.5rem 0}
+  footer{background:#fff;border-top:1px solid #ddd;padding:.75rem 1.5rem;font-size:.78rem;color:#666;text-align:center}
+  .spinner{display:inline-block;width:.85em;height:.85em;border:2px solid #fff;border-top-color:transparent;border-radius:50%;animation:spin .6s linear infinite;vertical-align:middle;margin-right:.4em}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @media(max-width:600px){form{flex-direction:column} input[type=text]{min-width:0}}
+</style>
+</head>
+<body>
+<header>
+  <h1>EU Regulatory RAG — Retrieval Demo</h1>
+  <p>PPWR &middot; UCPD &middot; EmpCo &nbsp;|&nbsp; EN / FR &nbsp;|&nbsp; <strong>PRELIMINARY</strong> &mdash; draft questions, uncalibrated gate, retrieval only</p>
+</header>
+<main>
+  <form id="search-form">
+    <div class="field" style="flex:1">
+      <label id="lbl-question">Question</label>
+      <input type="text" id="question" name="question" placeholder="e.g. When is a commercial practice misleading?" autocomplete="off">
+    </div>
+    <div class="field">
+      <label>Language</label>
+      <div class="radio-group">
+        <label><input type="radio" name="lang" value="EN" checked> EN</label>
+        <label><input type="radio" name="lang" value="FR"> FR</label>
+      </div>
+    </div>
+    <div class="field">
+      <label id="lbl-topk">Results</label>
+      <select id="top-k">
+        <option value="3">3</option>
+        <option value="5" selected>5</option>
+        <option value="10">10</option>
+      </select>
+    </div>
+    <div class="field">
+      <label>Mode</label>
+      <select id="mode">
+        <option value="hybrid" selected>Hybrid</option>
+        <option value="dense">Dense</option>
+      </select>
+    </div>
+    <button type="submit" id="search-btn">Search</button>
+  </form>
+
+  <div id="status"></div>
+  <div id="empco-note"></div>
+  <div id="results"></div>
+  <div id="date-section" style="display:none">
+    <h3 id="lbl-dates">EmpCo application / transposition dates (second pass)</h3>
+    <div id="date-results"></div>
+  </div>
+</main>
+<footer id="disclaimer"></footer>
+
+<script>
+const T = {
+  EN: {
+    question: "Question", topk: "Results", search: "Search", searching: "Searching…",
+    match: (c) => `Match — top-1 cosine: ${c}`,
+    nomatch: (c) => `NO CONFIDENT MATCH — top-1 cosine: ${c} (floor 0.45, UNCALIBRATED)`,
+    amending: "Amending", dates: "EmpCo application / transposition dates (second pass)",
+    expand: "Show full article", collapse: "Hide",
+    error: "Error", disclaimer_lbl: "Legal notice"
+  },
+  FR: {
+    question: "Question", topk: "Résultats", search: "Rechercher", searching: "Recherche…",
+    match: (c) => `Correspondance — cosinus top-1 : ${c}`,
+    nomatch: (c) => `AUCUNE CORRESPONDANCE FIABLE — cosinus top-1 : ${c} (seuil 0,45, NON ÉTALONNÉ)`,
+    amending: "Modifiant", dates: "Dates d'application / transposition EmpCo (deuxième passe)",
+    expand: "Afficher l'article complet", collapse: "Masquer",
+    error: "Erreur", disclaimer_lbl: "Avertissement"
+  }
+};
+
+function lang() { return document.querySelector('input[name=lang]:checked').value; }
+
+function applyLang() {
+  const t = T[lang()];
+  document.getElementById('lbl-question').textContent = t.question;
+  document.getElementById('lbl-topk').textContent = t.topk;
+  document.getElementById('search-btn').textContent = t.search;
+  document.getElementById('lbl-dates').textContent = t.dates;
+  document.getElementById('question').placeholder =
+    lang() === 'EN' ? 'e.g. When is a commercial practice misleading?' : 'ex. Quand une pratique commerciale est-elle trompeuse ?';
+}
+
+document.querySelectorAll('input[name=lang]').forEach(r => r.addEventListener('change', applyLang));
+
+function fwBadgeClass(fw) {
+  return 'badge badge-fw badge-' + (fw || '').toLowerCase();
+}
+
+function renderCard(h, t, container) {
+  const card = document.createElement('div');
+  card.className = 'card';
+  const hdr = document.createElement('div');
+  hdr.className = 'card-header';
+
+  const rank = document.createElement('span');
+  rank.className = 'rank';
+  rank.textContent = '#' + h.rank;
+
+  const pid = document.createElement('span');
+  pid.className = 'parent-id';
+  pid.textContent = h.parent_id;
+
+  const fw = document.createElement('span');
+  fw.className = fwBadgeClass(h.framework);
+  fw.textContent = (h.framework || '').toUpperCase();
+
+  const cos = document.createElement('span');
+  cos.className = 'cosine';
+  cos.textContent = 'cosine ' + h.dense_cosine.toFixed(3);
+
+  hdr.appendChild(rank);
+  hdr.appendChild(pid);
+  hdr.appendChild(fw);
+  if (h.is_amending) {
+    const ab = document.createElement('span');
+    ab.className = 'badge badge-amending';
+    ab.textContent = t.amending;
+    hdr.appendChild(ab);
+  }
+  hdr.appendChild(cos);
+
+  if (h.title) {
+    const tit = document.createElement('div');
+    tit.className = 'article-title';
+    tit.textContent = h.label + (h.title ? ' — ' + h.title : '');
+    hdr.appendChild(tit);
+  } else {
+    const tit = document.createElement('div');
+    tit.className = 'article-title';
+    tit.textContent = h.label;
+    hdr.appendChild(tit);
+  }
+
+  const body = document.createElement('div');
+  body.className = 'card-body';
+
+  const cid = document.createElement('div');
+  cid.className = 'chunk-id';
+  cid.textContent = 'chunk: ' + h.chunk_id;
+
+  const txt = document.createElement('pre');
+  txt.className = 'chunk-text';
+  txt.textContent = h.matched_text || '';
+
+  body.appendChild(cid);
+  body.appendChild(txt);
+
+  if (h.text && h.text !== h.matched_text) {
+    const btn = document.createElement('button');
+    btn.className = 'expand-btn';
+    btn.textContent = t.expand;
+    const full = document.createElement('pre');
+    full.className = 'full-text';
+    full.textContent = h.text;
+    btn.addEventListener('click', () => {
+      const open = full.style.display === 'block';
+      full.style.display = open ? 'none' : 'block';
+      btn.textContent = open ? t.expand : t.collapse;
+    });
+    body.appendChild(btn);
+    body.appendChild(full);
+  }
+
+  card.appendChild(hdr);
+  card.appendChild(body);
+  container.appendChild(card);
+}
+
+document.getElementById('search-form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const q = document.getElementById('question').value.trim();
+  if (!q) return;
+  const t = T[lang()];
+  const btn = document.getElementById('search-btn');
+  btn.disabled = true;
+  btn.innerHTML = '<span class="spinner"></span>' + t.searching;
+
+  const status = document.getElementById('status');
+  const empcoNote = document.getElementById('empco-note');
+  const results = document.getElementById('results');
+  const dateSection = document.getElementById('date-section');
+  const dateResults = document.getElementById('date-results');
+  const disclaimer = document.getElementById('disclaimer');
+  status.style.display = 'none';
+  empcoNote.style.display = 'none';
+  results.innerHTML = '';
+  dateSection.style.display = 'none';
+  dateResults.innerHTML = '';
+
+  try {
+    const res = await fetch('/api/search', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({
+        question: q,
+        lang: lang(),
+        top_k: parseInt(document.getElementById('top-k').value),
+        mode: document.getElementById('mode').value
+      })
+    });
+    const data = await res.json();
+    if (!res.ok) {
+      status.className = 'error';
+      status.textContent = t.error + ': ' + (data.error || res.status);
+      status.style.display = 'block';
+      return;
+    }
+
+    const c = data.top1_dense_cosine != null ? data.top1_dense_cosine.toFixed(3) : 'n/a';
+    if (data.gate && data.gate.passed) {
+      status.className = 'match';
+      status.textContent = t.match(c);
+    } else {
+      status.className = 'no-match';
+      status.textContent = t.nomatch(c);
+    }
+    status.style.display = 'block';
+
+    if (data.empco_theme) {
+      empcoNote.style.display = 'block';
+      empcoNote.textContent = lang() === 'EN'
+        ? 'Note: EmpCo (Directive 2024/825) amends the UCPD. The substantive rules for green claims sit in the UCPD articles and Annex I listed first; the EmpCo text records what changed and the application dates.'
+        : 'Note : la directive EmpCo (2024/825) modifie la PPDC. Les règles de fond sur les allégations environnementales figurent dans les articles de la PPDC et l\'annexe I listés en premier.';
+    }
+
+    if (!data.hits_hidden) {
+      (data.hits || []).forEach(h => renderCard(h, t, results));
+      if ((data.date_pass_hits || []).length) {
+        dateSection.style.display = 'block';
+        data.date_pass_hits.forEach(h => renderCard(h, t, dateResults));
+      }
+    }
+
+    if (data.disclaimer) {
+      disclaimer.textContent = data.disclaimer;
+    }
+  } catch (err) {
+    status.className = 'error';
+    status.textContent = t.error + ': ' + err.message;
+    status.style.display = 'block';
+  } finally {
+    btn.disabled = false;
+    btn.textContent = t.search;
+  }
+});
+
+applyLang();
+</script>
+</body>
+</html>

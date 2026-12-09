@@ -1,0 +1,33 @@
+languages: [EN, FR]
+
+frameworks:
+  - id: ppwr
+    name: PPWR
+    type: regulation
+    documents:
+      - celex: "32025R0040"            # original
+        take: [recitals]
+      - celex: "02025R0040-20250122"   # updated
+        take: [articles, annexes]
+        # The EN consolidated version does not exist on Cellar (HTTP 404).
+        # For EN only, fall back to the EN original, taken in full.
+        lang_overrides:
+          EN:
+            celex: "32025R0040"
+            take: [recitals, articles, annexes]
+
+  - id: ucpd
+    name: UCPD
+    type: directive
+    documents:
+      - celex: "32005L0029"            # original
+        take: [recitals]
+      - celex: "02005L0029-20260927"   # updated
+        take: [articles, annexes]
+
+  - id: empco
+    name: EmpCo
+    type: directive
+    documents:
+      - celex: "32024L0825"            # original, no updated version found
+        take: [recitals, articles, annexes]

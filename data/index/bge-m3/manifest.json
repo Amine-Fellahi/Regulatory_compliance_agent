@@ -1,0 +1,66 @@
+{
+  "built_at_utc": "2026-12-09T12:54:49+00:00",
+  "embedder": {
+    "backend": "bge-m3",
+    "model": "BAAI/bge-m3",
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "device": "cpu",
+    "max_length": 8192,
+    "dim": 1024,
+    "torch": "2.15.0"
+  },
+  "embedded_field": "embed_text",
+  "normalized": true,
+  "dtype": "float32",
+  "python": "3.13.1",
+  "weights_note": "Model weights are NOT stored in data/index; they live in the HF cache and are re-fetched by pinned revision hash.",
+  "langs": {
+    "EN": {
+      "n_chunks": 492,
+      "by_framework": {
+        "empco": 55,
+        "ppwr": 373,
+        "ucpd": 64
+      },
+      "chunk_files_sha256": {
+        "data/chunks/empco/EN.jsonl": "f71b19548efba47457098692f097a9cdd0ff07a51cf02f2fef274cb59b7e33c1",
+        "data/chunks/ppwr/EN.jsonl": "4fbdb0af96d0801c71f12e4760c59b74a8f45aa554f3cd8ce9da9c6b1063d3ec",
+        "data/chunks/ucpd/EN.jsonl": "d865bf5afb54e3dc554307d3da28d2b8c989099878f91baf22070708d750054f"
+      },
+      "embeddings_sha256": "374ed55ef257fee1b8b8bd3e34dfc0f3b38fccc6f67f83e48c289cddcaec9620",
+      "meta_sha256": "1f6fee7b5a607eb69eb969c092934d5f397a986bd566b58d8d1b2078454df610",
+      "embeddings_shape": [
+        492,
+        1024
+      ],
+      "token_len_max": 643,
+      "token_len_mean": 247.3,
+      "truncated_count": 0,
+      "embed_seconds": 357.4
+    },
+    "FR": {
+      "n_chunks": 492,
+      "by_framework": {
+        "empco": 55,
+        "ppwr": 373,
+        "ucpd": 64
+      },
+      "chunk_files_sha256": {
+        "data/chunks/empco/FR.jsonl": "76ee268d60f1766b19604cfea4fc0181b1062ba9aaf01d5676785a9a9abaa7d6",
+        "data/chunks/ppwr/FR.jsonl": "ccb90c5803c0304479eddffe8811b639e2375e403aa6bbcb42d5e260a362fc34",
+        "data/chunks/ucpd/FR.jsonl": "4ef5e5a8ddbd8889b98e01e0a89014bb08998daf5234b719d5b76f7cb93c870d"
+      },
+      "embeddings_sha256": "019cea469a2969e0d16e1822add2e40328a48ddd98108b4e10acec2097dce800",
+      "meta_sha256": "e922ec5acc1d77b190f83c8b517aabb4251a2f0dddb34c12b16b6d2da93b9c14",
+      "embeddings_shape": [
+        492,
+        1024
+      ],
+      "token_len_max": 810,
+      "token_len_mean": 311.4,
+      "truncated_count": 0,
+      "embed_seconds": 356.1
+    }
+  },
+  "total_build_seconds": 713.8
+}
